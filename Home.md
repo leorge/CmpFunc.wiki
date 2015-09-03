@@ -18,8 +18,8 @@ The last field is a ratio to rand() function.
        log2(n) : 10.8 ( 13.0 )	rate = 1.12
       log2N(n) : 14.1 ( 16.4 )	rate = 1.47
       log2c(n) : 17.3 ( 19.5 )	rate = 1.79
-log2N() and log2c() returns the most significant "1" bit as log2-oid,
-they are faster than `log(n)/log(2)`.
+log2N() and log2c() returns the most significant "1" bit as log2-oid.  
+They are faster than `log(n)/log(2)`.
 However, log2(n) is the fastest!  
 log2N(n) : binary search  
 log2c(n) : linear search.  
