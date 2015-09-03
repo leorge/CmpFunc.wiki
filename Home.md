@@ -1,5 +1,5 @@
 Welcome to the CmpFunc wiki!
-This project is created to compare processing time of operation or log() functions for QMIsort project.
+This project is created to compare processing time of operations and log() functions for QMIsort project.
 The result is below.
 The 3rd field is the processing time in microseconds except overhead of function call.
 The 5th field is the measured processing time of repeated function call.
