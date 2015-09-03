@@ -23,6 +23,6 @@ They are faster than `log(n)/log(2)`.
 However, log2(n) is the fastest.  
 log2N(n) : binary search  
 log2c(n) : linear search.  
-log2(n) converts data type twice for QMIsort as below.  
+log(n) and log2(n) convert data type twice for QMIsort as below.  
 
     return  (int)log2((double)n);
