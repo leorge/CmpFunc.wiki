@@ -20,7 +20,7 @@ The last field is a ratio to rand() function.
       log2c(n) : 17.3 ( 19.5 )	rate = 1.79
 log2N() and log2c() returns the most significant "1" bit as log2-oid;
 log2N(n) uses binary search,
-log2c(n) uses linear search.  
+log2c(n) uses linear search.
 They are faster than `log(n)/log(2)`.
 However, log2(n) is the fastest.
 log(n) and log2(n) convert data type twice for QMIsort as below.  
