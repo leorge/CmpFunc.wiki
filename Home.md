@@ -3,7 +3,7 @@ This project is created to compare processing time of operations and log() funct
 The result is below.
 The 3rd field is the processing time in microseconds except overhead of function call.
 The 5th field is the measured processing time of repeated function call.
-The last field is a ratio to rand() function.
+**The last field is a ratio to rand() function.**
 
     Test : 1000000 times  n = 1024 overhead = 2.2 base(random) = 9.6 (= 11.9 - O.H.)
            3+n : 0.4 ( 2.6 )	rate = 0.04
